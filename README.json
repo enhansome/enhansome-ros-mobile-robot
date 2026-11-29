@@ -39,8 +39,8 @@
             "id": 255865180,
             "language": "Python",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-28T14:51:53Z",
-            "open_issues": 51,
+            "last_commit": "2026-11-29T14:52:51Z",
+            "open_issues": 52,
             "owner": "gazebosim",
             "repo": "docs",
             "stars": 92,
@@ -214,7 +214,7 @@
             "open_issues": 45,
             "owner": "ros-industrial",
             "repo": "universal_robot",
-            "stars": 1428,
+            "stars": 1429,
             "topics": [
               "moveit",
               "ros-industrial",
@@ -289,7 +289,7 @@
             "open_issues": 6,
             "owner": "realsenseai",
             "repo": "realsense-ros",
-            "stars": 3492,
+            "stars": 3493,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:54.340Z"
@@ -474,7 +474,7 @@
             "open_issues": 360,
             "owner": "CMU-Perceptual-Computing-Lab",
             "repo": "openpose",
-            "stars": 34620,
+            "stars": 34622,
             "topics": [
               "caffe",
               "computer-vision",
@@ -623,7 +623,7 @@
             "open_issues": 293,
             "owner": "HKUST-Aerial-Robotics",
             "repo": "VINS-Mono",
-            "stars": 6086,
+            "stars": 6087,
             "topics": [
               "state-estimation",
               "vins",
@@ -648,7 +648,7 @@
             "open_issues": 138,
             "owner": "JakobEngel",
             "repo": "dso",
-            "stars": 2460,
+            "stars": 2459,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:54.340Z"
@@ -669,7 +669,7 @@
             "open_issues": 193,
             "owner": "uzh-rpg",
             "repo": "rpg_svo",
-            "stars": 2239,
+            "stars": 2238,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:54.340Z"
@@ -937,7 +937,7 @@
             "open_issues": 806,
             "owner": "raulmur",
             "repo": "ORB_SLAM2",
-            "stars": 10282,
+            "stars": 10281,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:54.340Z"
@@ -979,7 +979,7 @@
             "open_issues": 806,
             "owner": "raulmur",
             "repo": "ORB_SLAM2",
-            "stars": 10282,
+            "stars": 10281,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:54.340Z"
@@ -1000,7 +1000,7 @@
             "open_issues": 575,
             "owner": "UZ-SLAMLab",
             "repo": "ORB_SLAM3",
-            "stars": 9280,
+            "stars": 9281,
             "topics": [
               "slam-algorithms"
             ]
@@ -1023,7 +1023,7 @@
             "open_issues": 5,
             "owner": "mp3guy",
             "repo": "ElasticFusion",
-            "stars": 1933,
+            "stars": 1934,
             "topics": [
               "cuda",
               "reconstruction",
@@ -1048,7 +1048,7 @@
             "open_issues": 557,
             "owner": "introlab",
             "repo": "rtabmap_ros",
-            "stars": 1565,
+            "stars": 1567,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:54.340Z"
@@ -1111,7 +1111,7 @@
             "open_issues": 187,
             "owner": "TixiaoShan",
             "repo": "LIO-SAM",
-            "stars": 4989,
+            "stars": 4990,
             "topics": [
               "3d-mapping",
               "lidar-inertial",
@@ -1180,7 +1180,7 @@
             "open_issues": 126,
             "owner": "koide3",
             "repo": "hdl_graph_slam",
-            "stars": 2352,
+            "stars": 2351,
             "topics": [
               "hdl-graph-slam",
               "lidar",
@@ -1336,7 +1336,7 @@
             "open_issues": 9,
             "owner": "personalrobotics",
             "repo": "OpenChisel",
-            "stars": 508,
+            "stars": 509,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:54.340Z"
@@ -1346,7 +1346,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:34:46.397Z",
+    "last_updated": "2026-11-29T22:51:02.072Z",
     "original_repository_info": {
       "archived": false,
       "description": " 😎 A curated list of awesome mobile robots study resources based on ROS (including SLAM, odometry and navigation, manipulation)",
@@ -1358,7 +1358,7 @@
       "open_issues": 10,
       "owner": "shannon112",
       "repo": "awesome-ros-mobile-robot",
-      "stars": 507,
+      "stars": 508,
       "topics": [
         "awesome-list",
         "manipulation",
